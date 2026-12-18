@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 2 - Work-Life Balance | Oxford Business Result Intermediate</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #2b3440; /* Steel gray background to reduce eye strain */
+            color: #e2e8f0;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #2b3440;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #475569;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+        .steel-card {
+            background-color: #364150;
+            border: 1px solid #475569;
+        }
+        .steel-input {
+            background-color: #242c37;
+            border: 1px solid #526073;
+            color: #f1f5f9;
+            transition: all 0.2s ease;
+        }
+        .steel-input:focus {
+            outline: none;
+            border-color: #60a5fa;
+            box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.25);
+        }
+        .correct-field {
+            border-color: #34d399 !important;
+            background-color: rgba(16, 185, 129, 0.12) !important;
+            color: #a7f3d0 !important;
+        }
+        .incorrect-field {
+            border-color: #f87171 !important;
+            background-color: rgba(239, 68, 68, 0.12) !important;
+            color: #fecaca !important;
+        }
+        .word-chip {
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .word-chip:hover {
+            transform: translateY(-1px);
+            background-color: #4b5c73;
+        }
+        .word-chip.used {
+            opacity: 0.45;
+            text-decoration: line-through;
+        }
+        .img-card img {
+            transition: transform 0.35s ease;
+        }
+        .img-card:hover img {
+            transform: scale(1.04);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-sky-500/30 selection:text-sky-200">
+
+    <!-- Header -->
+    <header class="border-b border-slate-600/70 bg-[#232b35]/90 backdrop-blur-md sticky top-0 z-30">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+                <p class="text-xs font-semibold uppercase tracking-widest text-sky-400">Oxford Business Result Intermediate</p>
+                <h1 class="text-xl sm:text-2xl font-bold text-slate-100 tracking-tight">Unit 2 - Work-Life Balance</h1>
+            </div>
+            <div class="flex items-center gap-3 text-sm">
+                <span class="px-3 py-1 rounded-full bg-slate-700/80 border border-slate-500/50 text-slate-200 font-medium">
+                    Working with words
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 space-y-10 flex-grow">
+
+        <!-- Photorealistic Visual Aids Grid -->
+        <section aria-label="Visual Aids" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="img-card rounded-2xl overflow-hidden steel-card shadow-lg relative group h-40">
+                <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=800&q=80"
+                     alt="Home-working setup"
+                     onerror="this.src='https://placehold.co/800x400/364150/e2e8f0?text=Home-Working'"
+                     class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent flex items-end p-3">
+                    <span class="text-xs font-medium text-slate-100 tracking-wide">Home-working &amp; Flexitime</span>
+                </div>
+            </div>
+            <div class="img-card rounded-2xl overflow-hidden steel-card shadow-lg relative group h-40">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+                     alt="Office core hours collaboration"
+                     onerror="this.src='https://placehold.co/800x400/364150/e2e8f0?text=Core+Hours'"
+                     class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent flex items-end p-3">
+                    <span class="text-xs font-medium text-slate-100 tracking-wide">Core Hours &amp; Lunch Break</span>
+                </div>
+            </div>
+            <div class="img-card rounded-2xl overflow-hidden steel-card shadow-lg relative group h-40">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+                     alt="Annual leave and relaxation"
+                     onerror="this.src='https://placehold.co/800x400/364150/e2e8f0?text=Annual+Leave'"
+                     class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent flex items-end p-3">
+                    <span class="text-xs font-medium text-slate-100 tracking-wide">Annual Leave &amp; Work-Life Balance</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exercise 1 -->
+        <section class="steel-card rounded-2xl p-5 sm:p-8 shadow-xl space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-600/70 pb-4">
+                <div class="flex items-start gap-3">
+                    <span class="flex-shrink-0 w-8 h-8 rounded-full bg-amber-500/20 border border-amber-400/60 text-amber-300 font-bold flex items-center justify-center text-sm">1</span>
+                    <h2 class="text-lg sm:text-xl font-semibold text-slate-100 leading-snug">
+                        Complete the sentences with the phrases from the list.
+                    </h2>
+                </div>
+                <span id="ex1-score" class="text-sm font-medium text-slate-300 bg-slate-800/70 px-3 py-1.5 rounded-lg border border-slate-600 self-start sm:self-auto hidden"></span>
+            </div>
+
+            <!-- Word Bank -->
+            <div class="bg-[#28313d] border border-slate-600/80 rounded-xl p-4">
+                <div id="word-bank" class="flex flex-wrap gap-2">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+
+            <!-- Sentences Container -->
+            <div id="ex1-container" class="space-y-4 text-slate-200 leading-relaxed text-[15px] sm:text-base">
+                <!-- Populated by JS -->
+            </div>
+
+            <!-- Exercise 1 Controls -->
+            <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-slate-600/70">
+                <button onclick="checkExercise1()" class="px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 active:scale-[0.98] text-white font-semibold text-sm shadow-md transition">
+                    Check Answers
+                </button>
+                <button onclick="resetExercise1()" class="px-5 py-2.5 rounded-xl bg-slate-700 hover:bg-slate-600 active:scale-[0.98] text-slate-200 font-medium text-sm border border-slate-500 transition">
+                    Reset
+                </button>
+            </div>
+        </section>
+
+        <!-- Exercise 2 -->
+        <section class="steel-card rounded-2xl p-5 sm:p-8 shadow-xl space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-600/70 pb-4">
+                <div class="flex items-start gap-3">
+                    <span class="flex-shrink-0 w-8 h-8 rounded-full bg-amber-500/20 border border-amber-400/60 text-amber-300 font-bold flex items-center justify-center text-sm">2</span>
+                    <h2 class="text-lg sm:text-xl font-semibold text-slate-100 leading-snug">
+                        Choose the correct words (a, b or c) to complete 1–6 in the text.
+                    </h2>
+                </div>
+                <span id="ex2-score" class="text-sm font-medium text-slate-300 bg-slate-800/70 px-3 py-1.5 rounded-lg border border-slate-600 self-start sm:self-auto hidden"></span>
+            </div>
+
+            <!-- Reading Text Box -->
+            <div class="bg-[#28313d] border border-slate-600 rounded-xl p-5 sm:p-6 space-y-4 text-slate-200 leading-relaxed text-[15px] sm:text-base shadow-inner">
+                <p>
+                    According to research by Peran Kandola, a business psychology firm, <strong class="text-slate-100">86%</strong> of employees also see a link between their moods and how well they do their work. How can this help us at work?
+                </p>
+                <ul class="space-y-3 list-disc pl-5 marker:text-sky-400">
+                    <li>
+                        Take control. If you don't like the terms and
+                        <span class="font-semibold text-sky-300 mx-1">1</span>
+                        <select id="q2-1" class="steel-input rounded-lg px-2.5 py-1 text-sm font-medium inline-block my-0.5">
+                            <option value="">________</option>
+                            <option value="a">a) conditions</option>
+                            <option value="b">b) agreements</option>
+                            <option value="c">c) employment</option>
+                        </select>
+                        at your company, do something about it. Talk to someone or maybe even change jobs.
+                    </li>
+                    <li>
+                        Don't work late every day or be the person who always says, 'I'll work
+                        <span class="font-semibold text-sky-300 mx-1">2</span>
+                        <select id="q2-2" class="steel-input rounded-lg px-2.5 py-1 text-sm font-medium inline-block my-0.5">
+                            <option value="">________</option>
+                            <option value="a">a) core hours</option>
+                            <option value="b">b) overtime</option>
+                            <option value="c">c) unpaid</option>
+                        </select>!'
+                        It'll only end up with you needing to take
+                        <span class="font-semibold text-sky-300 mx-1">3</span>
+                        <select id="q2-3" class="steel-input rounded-lg px-2.5 py-1 text-sm font-medium inline-block my-0.5">
+                            <option value="">________</option>
+                            <option value="a">a) annual</option>
+                            <option value="b">b) statutory</option>
+                            <option value="c">c) sick</option>
+                        </select>
+                        leave.
+                    </li>
+                    <li>
+                        Keep your body healthy as well as your mind. Try cycling to work or do exercise during your
+                        <span class="font-semibold text-sky-300 mx-1">4</span>
+                        <select id="q2-4" class="steel-input rounded-lg px-2.5 py-1 text-sm font-medium inline-block my-0.5">
+                            <option value="">________</option>
+                            <option value="a">a) holiday</option>
+                            <option value="b">b) lunch break</option>
+                            <option value="c">c) unpaid leave</option>
+                        </select>
+                        like a walk round the building.
+                    </li>
+                    <li>
+                        Aim for a good work-life
+                        <span class="font-semibold text-sky-300 mx-1">5</span>
+                        <select id="q2-5" class="steel-input rounded-lg px-2.5 py-1 text-sm font-medium inline-block my-0.5">
+                            <option value="">________</option>
+                            <option value="a">a) balance</option>
+                            <option value="b">b) day</option>
+                            <option value="c">c) flexible</option>
+                        </select>.
+                        Make time for your family and friends. Make sure you take time off when you need it and always take your full
+                        <span class="font-semibold text-sky-300 mx-1">6</span>
+                        <select id="q2-6" class="steel-input rounded-lg px-2.5 py-1 text-sm font-medium inline-block my-0.5">
+                            <option value="">________</option>
+                            <option value="a">a) paternity leave</option>
+                            <option value="b">b) annual leave</option>
+                            <option value="c">c) flexitime</option>
+                        </select>.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Reference Options Grid (matching the book layout) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-sm text-slate-300 bg-[#28313d]/60 rounded-xl p-4 border border-slate-600/60">
+                <div><span class="font-semibold text-sky-400 mr-1.5">1</span> a) conditions &nbsp; b) agreements &nbsp; c) employment</div>
+                <div><span class="font-semibold text-sky-400 mr-1.5">2</span> a) core hours &nbsp; b) overtime &nbsp; c) unpaid</div>
+                <div><span class="font-semibold text-sky-400 mr-1.5">3</span> a) annual &nbsp; b) statutory &nbsp; c) sick</div>
+                <div><span class="font-semibold text-sky-400 mr-1.5">4</span> a) holiday &nbsp; b) lunch break &nbsp; c) unpaid leave</div>
+                <div><span class="font-semibold text-sky-400 mr-1.5">5</span> a) balance &nbsp; b) day &nbsp; c) flexible</div>
+                <div><span class="font-semibold text-sky-400 mr-1.5">6</span> a) paternity leave &nbsp; b) annual leave &nbsp; c) flexitime</div>
+            </div>
+
+            <!-- Exercise 2 Controls -->
+            <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-slate-600/70">
+                <button onclick="checkExercise2()" class="px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 active:scale-[0.98] text-white font-semibold text-sm shadow-md transition">
+                    Check Answers
+                </button>
+                <button onclick="resetExercise2()" class="px-5 py-2.5 rounded-xl bg-slate-700 hover:bg-slate-600 active:scale-[0.98] text-slate-200 font-medium text-sm border border-slate-500 transition">
+                    Reset
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-600/70 bg-[#232b35] py-5 mt-8">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+            <p class="text-slate-300 font-medium tracking-wide text-sm">Teacher Verónica Hermida</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Logic -->
+    <script>
+        // Data for Exercise 1
+        const wordBank = [
+            "flexitime", "overtime", "home-working", "core hours",
+            "lunch break", "public holiday", "paternity leave",
+            "unpaid leave", "annual leave", "statutory pay"
+        ];
+
+        const ex1Items = [
+            { id: 1, before: "I work", after: ", so I can start and finish my working day whenever I like.", answer: "flexitime", prefilled: true },
+            { id: 2, before: "Our employees'", after: "are between ten and four, when they have to be in the office.", answer: "core hours" },
+            { id: 3, before: "Last week, I worked for 55 hours, so I did 20 hours", after: ".", answer: "overtime" },
+            { id: 4, before: "I work from home once a week because my company has a system of", after: ".", answer: "home-working" },
+            { id: 5, before: "With maternity leave, the first 12 weeks are fully paid and then you receive 27 weeks'", after: ", which is less.", answer: "statutory pay" },
+            { id: 6, before: "I rarely take a", after: ". I usually keep working and eat my sandwich at my desk.", answer: "lunch break" },
+            { id: 7, before: "In many countries, 1st January is a", after: ".", answer: "public holiday" },
+            { id: 8, before: "Nowadays, more fathers are taking", after: "to help with a new baby.", answer: "paternity leave" },
+            { id: 9, before: "Last year, I took six months", after: "to travel round the world. It was a great experience but I missed receiving a salary!", answer: "unpaid leave" },
+            { id: 10, before: "I need to take the rest of my", after: "before the end of the year or I'll lose it.", answer: "annual leave" }
+        ];
+
+        // Correct answers for Exercise 2
+        const ex2Answers = {
+            "q2-1": "a", // conditions
+            "q2-2": "b", // overtime
+            "q2-3": "c", // sick
+            "q2-4": "b", // lunch break
+            "q2-5": "a", // balance
+            "q2-6": "b"  // annual leave
+        };
+
+        let activeInputId = null;
+
+        // Render Exercise 1 UI
+        function renderExercise1() {
+            const bankEl = document.getElementById("word-bank");
+            bankEl.innerHTML = "";
+            wordBank.forEach(word => {
+                const chip = document.createElement("button");
+                chip.type = "button";
+                chip.textContent = word;
+                chip.className = `word-chip px-3 py-1.5 rounded-lg bg-[#3a4758] border border-slate-500 text-slate-100 text-sm font-medium ${word === "flexitime" ? "used" : ""}`;
+                chip.dataset.word = word;
+                chip.onclick = () => insertWord(word);
+                bankEl.appendChild(chip);
+            });
+
+            const container = document.getElementById("ex1-container");
+            container.innerHTML = "";
+            ex1Items.forEach(item => {
+                const row = document.createElement("div");
+                row.className = "flex items-start gap-3";
+                row.innerHTML = `
+                    <span class="font-semibold text-sky-400 w-6 text-right flex-shrink-0 pt-0.5">${item.id}</span>
+                    <p class="flex-grow">
+                        ${item.before}
+                        <input
+                            type="text"
+                            id="ex1-input-${item.id}"
+                            value="${item.prefilled ? item.answer : ''}"
+                            ${item.prefilled ? 'readonly' : ''}
+                            autocomplete="off"
+                            onfocus="activeInputId = 'ex1-input-${item.id}'"
+                            oninput="updateWordBankStates()"
+                            placeholder="................"
+                            class="steel-input rounded-lg px-2.5 py-1 mx-1 text-sm sm:text-base w-40 sm:w-44 text-center ${item.prefilled ? 'italic text-emerald-300 border-emerald-500/50 bg-emerald-950/30' : ''}"
+                        />
+                        ${item.after}
+                    </p>
+                `;
+                container.appendChild(row);
+            });
+        }
+
+        // Insert word from bank into focused or first empty input
+        function insertWord(word) {
+            let target = activeInputId ? document.getElementById(activeInputId) : null;
+            if (!target || target.readOnly) {
+                target = Array.from(document.querySelectorAll('#ex1-container input:not([readonly])'))
+                    .find(inp => inp.value.trim() === "");
+            }
+            if (target) {
+                target.value = word;
+                target.classList.remove("correct-field", "incorrect-field");
+                updateWordBankStates();
+                target.focus();
+            }
+        }
+
+        // Visually strike through words already typed
+        function updateWordBankStates() {
+            const usedValues = Array.from(document.querySelectorAll('#ex1-container input'))
+                .map(inp => inp.value.trim().toLowerCase());
+            document.querySelectorAll('#word-bank .word-chip').forEach(chip => {
+                if (usedValues.includes(chip.dataset.word.toLowerCase())) {
+                    chip.classList.add("used");
+                } else {
+                    chip.classList.remove("used");
+                }
+            });
+        }
+
+        // Check Exercise 1
+        function checkExercise1() {
+            let score = 0;
+            ex1Items.forEach(item => {
+                const inp = document.getElementById(`ex1-input-${item.id}`);
+                const val = inp.value.trim().toLowerCase();
+                inp.classList.remove("correct-field", "incorrect-field");
+                if (val === item.answer.toLowerCase()) {
+                    inp.classList.add("correct-field");
+                    score++;
+                } else {
+                    inp.classList.add("incorrect-field");
+                }
+            });
+            const scoreBadge = document.getElementById("ex1-score");
+            scoreBadge.textContent = `Score: ${score} / ${ex1Items.length}`;
+            scoreBadge.classList.remove("hidden");
+        }
+
+        // Reset Exercise 1
+        function resetExercise1() {
+            ex1Items.forEach(item => {
+                if (!item.prefilled) {
+                    const inp = document.getElementById(`ex1-input-${item.id}`);
+                    inp.value = "";
+                    inp.classList.remove("correct-field", "incorrect-field");
+                }
+            });
+            document.getElementById("ex1-score").classList.add("hidden");
+            updateWordBankStates();
+        }
+
+        // Check Exercise 2
+        function checkExercise2() {
+            let score = 0;
+            const total = Object.keys(ex2Answers).length;
+            Object.entries(ex2Answers).forEach(([id, correctVal]) => {
+                const sel = document.getElementById(id);
+                sel.classList.remove("correct-field", "incorrect-field");
+                if (sel.value === correctVal) {
+                    sel.classList.add("correct-field");
+                    score++;
+                } else {
+                    sel.classList.add("incorrect-field");
+                }
+            });
+            const scoreBadge = document.getElementById("ex2-score");
+            scoreBadge.textContent = `Score: ${score} / ${total}`;
+            scoreBadge.classList.remove("hidden");
+        }
+
+        // Reset Exercise 2
+        function resetExercise2() {
+            Object.keys(ex2Answers).forEach(id => {
+                const sel = document.getElementById(id);
+                sel.value = "";
+                sel.classList.remove("correct-field", "incorrect-field");
+            });
+            document.getElementById("ex2-score").classList.add("hidden");
+        }
+
+        // Initialize on load
+        window.onload = () => {
+            renderExercise1();
+        };
+    </script>
+</body>
+</html>
